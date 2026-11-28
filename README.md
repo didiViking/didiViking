@@ -17,5 +17,5 @@
 <h2 align="center">🌍 didiViking Tour</h2>
 
 <p align="center">
-  <img src="./assets/didiviking_on_tour.png" alt="didiViking Tour – Upcoming Talks" width="900">
+  <img src="./assets/didiviking_on_tour.jpeg" alt="didiViking Tour – Upcoming Talks" width="900">
 </p>
